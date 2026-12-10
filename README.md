@@ -56,6 +56,12 @@ The analysis shows that Airbnb demand is concentrated in a few major cities, led
 
 ![Page 1: Market overview](<New folder/Screenshot 2026-12-09 121302.png>)
 
+![Page 2: Price Analysis](<New folder/Screenshot 2026-12-09 121334.png>)
+
+![Page 3: Host Performance](<New folder/Screenshot 2026-12-09 121404.png>)
+
+![Page 4: Guest Reviews](<New folder/Screenshot 2026-12-09 121429.png>)
+
 
 #### Author : AYODELE HARMONY BOLUWATIFE
 
