@@ -4,7 +4,7 @@ A power bi project exploring 280k Airbnb listings across Paris, New York, Sydney
 ### Purpose
 These dashboards analyse Airbnb listings across 10 global cities to show where travelers stay, how listings are priced, how hosts perform, and how guests rate their stays. They turn raw listing data into clear, visual insights for understanding the market.
 ### Data Source 
-Airbnb listings dataset provided as part of the AnalystLab Africa data analytics internship (week 1 task). The raw data is included in the `data/` folder for reproducibility.
+Airbnb listings dataset provided as part of the AnalystLab Africa data analytics internship (week 1 task). The raw data is included in the [Listings.cvs](New%20folder/Listings.cvs) folder for reproducibility.
 ### Features 
 •	4-page Power Bi dashboard covering market overview, pricing, host performance and guest reviews
 
