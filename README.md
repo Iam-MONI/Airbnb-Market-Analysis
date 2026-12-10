@@ -54,6 +54,8 @@ These insights help Airbnb and city teams decide where to grow supply, which hos
 ## Conclusion 
 The analysis shows that Airbnb demand is concentrated in a few major cities, led by Paris, New York and Sydney, and that travelers mostly chose entire homes and apartments for small groups. Guests rate their stays highly (average 93.41), and most hosts are identity-verified, which suggests trust and quality drive bookings. There is room to grow in cities like Hong Kong and Bangkok and Cape Town by adding more listings, improving host acceptance rates and increasing the share of superhosts. Overall, the dashboards turn raw listing data into clear insights that can guide supply growth, host support and pricing decisions.
 
+![Page 1: Market overview](New folder/Screenshot 2026-12-09 121302.png)
+
 
 #### Author : AYODELE HARMONY BOLUWATIFE
 
